@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Whiteflower Apartments Bari — Bari</title>
+<meta name="description" content="Whiteflower Apartments Bari: appartamenti a Bari vicino al mare. Prenota direttamente senza intermediari." />
+<style>
+  :root{
+    --bg:#fbfaf8;
+    --olive:#556b2f;
+    --olive-soft:#71884a;
+    --wood:#b68b52;
+    --sand:#f3eadf;
+    --muted:#556066;
+    --maxw:1100px;
+  }
+  *{box-sizing:border-box}
+  body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,var(--sand),#fff 60%); color:#222;}
+  .container{max-width:var(--maxw);margin:22px auto;padding:18px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
+  .brand{font-weight:800;font-size:20px;color:var(--olive);display:flex;align-items:center;gap:10px}
+  .brand .leaf{width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,var(--olive-soft),var(--olive));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+  nav .lang-switch button{margin-left:6px;padding:6px 8px;border-radius:8px;border:1px solid #e6dfd4;background:#fff;cursor:pointer;font-weight:600}
+  .hero{display:flex;flex-wrap:wrap;margin-top:14px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(30,30,20,0.06)}
+  .hero .left{flex:1 1 420px;min-width:280px}
+  .hero img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero .right{flex:1 1 420px;padding:22px}
+  h1{margin:0 0 6px 0;font-size:24px;color:var(--olive)}
+  .lead{color:var(--muted);margin-bottom:12px}
+  .badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .badge{background:var(--olive);color:#fff;padding:6px 10px;border-radius:999px;font-size:13px}
+  .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+  .card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,20,0.04)}
+  .apartments-list{display:flex;flex-direction:column;gap:12px}
+  .apt{display:flex;gap:12px;border-radius:10px;padding:8px;border:1px solid #efe6d8;align-items:center}
+  .apt img{width:140px;height:95px;object-fit:cover;border-radius:8px}
+  .apt .info{flex:1}
+  .apt h3{margin:0;color:var(--olive)}
+  .apt p{margin:6px 0 0 0;color:var(--muted);font-size:14px}
+  .gallery{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .gallery img{width:calc(50% - 4px);height:120px;object-fit:cover;border-radius:8px}
+  ul.services{list-style:none;padding:0;margin:12px 0 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  ul.services li{background:linear-gradient(180deg,#fff,#fbfaf8);padding:8px 10px;border-radius:8px;border:1px solid #efe6d8;font-size:14px;color:var(--muted)}
+  .contact-btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;color:#fff;background:var(--olive);font-weight:700}
+  .btn.wood{background:var(--wood)}
+  .small{font-size:13px;padding:8px 10px;border-radius:8px;background:#fff;border:1px solid #efe6d8;color:var(--muted)}
+  form .row{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  input[type=text],input[type=email],textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6dfd4}
+  textarea{min-height:100px;resize:vertical}
+  footer{margin-top:22px;text-align:center;color:var(--muted);font-size:14px;padding:18px}
+  /* mobile tweaks */
+  @media (max-width:860px){
+    .grid{grid-template-columns:1fr}
+    .hero{flex-direction:column}
+    .hero .left,.hero .right{min-width:0}
+    .apt img{width:120px;height:80px}
+  }
+</style>
+</head>
+<body>
+<div class="container" id="page">
+  <header>
+    <div class="brand">
+      <div class="leaf">WF</div>
+      <div>
+        <div style="font-size:14px;letter-spacing:0.6px">Whiteflower Apartments Bari</div>
+        <div style="font-size:12px;color:var(--muted)">Bari — Lungomare</div>
+      </div>
+    </div>
+    <nav class="lang-switch" aria-label="Selettore lingua">
+      <button data-lang="it">IT</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="pl">PL</button>
+    </nav>
+  </header>
+
+  <section class="hero" aria-label="Presentazione">
+    <div class="left">
+      <!-- immagine hero: sostituire con la tua -->
+      <img src="https://images.unsplash.com/photo-1505691723518-36a1b6a6fb11?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Vista mare Whiteflower">
+    </div>
+    <div class="right">
+      <h1 data-i18n="title">Appartamenti a 30m dal lungomare</h1>
+      <div class="lead" data-i18n="subtitle">Unità da 60 m², piano terra, arredamento tipico, due ingressi indipendenti. Vista mare a pochi metri.</div>
+
+      <div class="badges">
+        <span class="badge">30 m dal lungomare</span>
+        <span class="badge">900 m dalla spiaggia</span>
+        <span class="badge">Piano terra</span>
+      </div>
+
+      <div class="contact-btns">
+        <!-- WhatsApp link usa il formato wa.me/ + numero senza + -->
+        <a class="btn" href="https://wa.me/393401672538?text=Salve%20vorrei%20info%20sugli%20appartamenti%20Whiteflower" target="_blank" rel="noopener">WhatsApp</a>
+
+        <a class="btn wood" href="mailto:biancofiore.nicola@gmail.com?subject=Richiesta%20Whiteflower">Email</a>
+
+        <a class="small" href="#contact" data-i18n="contact">Contattaci</a>
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted);font-size:13px">
+        <strong data-i18n="distance_title">Posizione:</strong>
+        <span data-i18n="distance_text">Lungomare, Bari — 10 min dal centro e dalla stazione</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <main>
+      <div class="card">
+        <h2 data-i18n="section_apartments">I nostri appartamenti</h2>
+        <p data-i18n="intro_apartments">Abbiamo più unità — seleziona quella che ti interessa per maggiori dettagli o per inviare una richiesta.</p>
+
+        <div class="apartments-list" id="apartments">
+          <!-- ESEMPIO: DUPLICA questo blocco per aggiungere altri appartamenti -->
+          <article class="apt" data-apt-id="wf1">
+            <img src="https://images.unsplash.com/photo-1505691723518-36a1b6a6fb11?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Whiteflower 1">
+            <div class="info">
+              <h3 data-i18n="apt1_title">Whiteflower 1 — 60 m²</h3>
+              <p data-i18n="apt1_desc">Piano terra, 2 camere, cucina, bagno. Ideale per famiglie. Due ingressi indipendenti.</p>
+              <div style="margin-top:8px;display:flex;gap:8px;align-items:center">
+                <a class="small" href="#wf1" onclick="openDetail('wf1')">Dettagli</a>
+                <a class="btn" href="https://wa.me/393401672538?text=Vorrei%20prenotare%20Whiteflower%201" target="_blank" rel="noopener">Prenota</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="apt" data-apt-id="wf2">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Whiteflower 2">
+            <div class="info">
+              <h3 data-i18n="apt2_title">Whiteflower 2 — 55 m²</h3>
+              <p data-i18n="apt2_desc">Accogliente, arredamento tipico, adatto coppie e piccoli gruppi.</p>
+              <div style="margin-top:8px;display:flex;gap:8px;align-items:center">
+                <a class="small" href="#wf2" onclick="openDetail('wf2')">Dettagli</a>
+                <a class="btn" href="https://wa.me/393401672538?text=Vorrei%20prenotare%20Whiteflower%202" target="_blank" rel="noopener">Prenota</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- aggiungi qui altri appartamenti -->
+
+        </div>
+
+        <!-- dettaglio dinamico (mostrato quando l'utente clicca "Dettagli") -->
+        <div id="detail" style="margin-top:12px;display:none">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <img id="detail-img" src="" alt="" style="width:220px;height:140px;object-fit:cover;border-radius:8px">
+            <div>
+              <h3 id="detail-title"></h3>
+              <p id="detail-desc" style="color:var(--muted)"></p>
+              <ul class="services" id="detail-services"></ul>
+              <div style="margin-top:10px">
+                <a id="detail-wa" class="btn" href="#" target="_blank">Prenota via WhatsApp</a>
+                <a id="detail-mail" class="btn wood" href="#">Contatta via email</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h2 data-i18n="section_gallery">Galleria</h2>
+        <div class="gallery">
+          <!-- immagini segnaposto: sostituisci con le tue -->
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="interno">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="mare">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a1b6a6fb11?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="ulivi">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a1b6a6fb11?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="legno">
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h2 data-i18n="section_about">Descrizione</h2>
+        <p data-i18n="desc_full">Appartamento di 60mq a 30 metri dal lungomare, a 900mt dalla spiaggia di sabbia, a 10 minuti dal centro storico e dalla stazione ferroviaria.
+Al piano terra, nessuna scala, essenziale, con arredi tipici e ambiente ricostruito conservando le sue caratteristiche originali. Due ingressi indipendenti.
+
+La vista a prima mattina del mare blu a pochi metri è incantevole e renderà più piacevole la vostra visita a Bari.</p>
+
+        <p style="margin-top:8px;color:var(--muted)"><strong>CIS:</strong> BA07200691000000368 — <strong>CIN:</strong> IT072006C200033920</p>
+      </div>
+
+    </main>
+
+    <aside>
+      <div class="card">
+        <h3 data-i18n="section_services">Servizi principali</h3>
+        <ul class="services" id="services-list">
+          <li aria-label="WiFi">WiFi</li>
+          <li aria-label="Aria condizionata">Aria condizionata</li>
+          <li aria-label="Cucina attrezzata">Cucina attrezzata</li>
+          <li aria-label="Biancheria">Biancheria inclusa</li>
+          <li aria-label="Check-in flessibile">Check-in flessibile</li>
+        </ul>
+
+        <h3 style="margin-top:12px" data-i18n="section_map">Dove siamo</h3>
+        <p style="color:var(--muted);font-size:14px" data-i18n="map_text">Lungomare, Bari — posizione approssimativa. Sostituisci con il tuo indirizzo o una mappa embedded.</p>
+
+        <div style="height:180px;background:#f6f3ee;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-top:8px;color:var(--muted)">
+          <small>MAPPA (embed qui)</small>
+        </div>
+
+        <div style="margin-top:12px">
+          <h4 data-i18n="book_title">Prenota / Richiedi info</h4>
+          <p style="color:var(--muted);font-size:14px" data-i18n="book_text">Scrivici su WhatsApp o invia una mail. Oppure compila il form qui sotto.</p>
+        </div>
+
+      </div>
+
+      <div class="card" id="contact" style="margin-top:12px">
+        <h3 data-i18n="contact_form_title">Contattaci</h3>
+        <!-- form semplice: apre mail client -->
+        <form onsubmit="sendEmail(event)">
+          <div class="row">
+            <input type="text" id="name" placeholder="Nome" required>
+          </div>
+          <div class="row">
+            <input type="email" id="email" placeholder="Email" required>
+          </div>
+          <div class="row">
+            <select id="apt-select" required>
+              <option value="" data-i18n="choose">Seleziona appartamento...</option>
+              <option value="Whiteflower 1">Whiteflower 1</option>
+              <option value="Whiteflower 2">Whiteflower 2</option>
+            </select>
+          </div>
+          <div class="row">
+            <textarea id="message" placeholder="Messaggio / date richieste"></textarea>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit" data-i18n="send">Invia richiesta</button>
+            <a class="btn wood" href="https://wa.me/393401672538?text=Vorrei%20info%20sugli%20appartamenti%20Whiteflower" target="_blank">WhatsApp</a>
+          </div>
+        </form>
+      </div>
+
+    </aside>
+  </div>
+
+  <footer>
+    <div>© Whiteflower Apartments Bari — Pubblica senza intermediari</div>
+    <div style="margin-top:6px;font-size:13px;color:var(--muted)">Email: <a href="mailto:biancofiore.nicola@gmail.com">biancofiore.nicola@gmail.com</a> • Tel/WA: +39 340 167 2538</div>
+  </footer>
+</div>
+
+<script>
+/* ---------- dati descrittivi multi-appartamento (puoi estendere) ---------- */
+const APARTMENTS = {
+  "wf1": {
+    title: {"it":"Whiteflower 1 — 60 m²","en":"Whiteflower 1 — 60 m²","pl":"Whiteflower 1 — 60 m²"},
+    desc: {"it":"Piano terra, 2 camere, cucina, bagno. Ideale per famiglie. Due ingressi indipendenti.","en":"Ground floor, 2 bedrooms, kitchen, bathroom. Ideal for families. Two independent entrances.","pl":"Parter, 2 sypialnie, kuchnia, łazienka. Idealne dla rodzin. Dwa niezależne wejścia."},
+    img:"https://images.unsplash.com/photo-1505691723518-36a1b6a6fb11?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder",
+    services:["WiFi","Aria condizionata","Cucina attrezzata"]
+  },
+  "wf2": {
+    title: {"it":"Whiteflower 2 — 55 m²","en":"Whiteflower 2 — 55 m²","pl":"Whiteflower 2 — 55 m²"},
+    desc: {"it":"Accogliente, arredamento tipico, adatto coppie e piccoli gruppi.","en":"Cozy, typical furnishings, good for couples & small groups.","pl":"Przytulne, typowe wyposażenie, dobre dla par i małych grup."},
+    img:"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder",
+    services:["WiFi","Cucina","Biancheria inclusa"]
+  }
+};
+
+/* ---------- lingua (default it) ---------- */
+let LANG = 'it';
+const I18N = {
+  it: {
+    title: "Appartamenti a 30m dal lungomare",
+    subtitle: "Unità da 60 m², piano terra, arredamento tipico, due ingressi indipendenti. Vista mare a pochi metri.",
+    contact: "Contattaci",
+    section_apartments: "I nostri appartamenti",
+    intro_apartments: "Abbiamo più unità — seleziona quella che ti interessa per maggiori dettagli o per inviare una richiesta.",
+    apt1_title:"Whiteflower 1 — 60 m²",
+    apt1_desc:"Piano terra, 2 camere, cucina, bagno. Ideale per famiglie. Due ingressi indipendenti.",
+    apt2_title:"Whiteflower 2 — 55 m²",
+    apt2_desc:"Accogliente, arredamento tipico, adatto coppie e piccoli gruppi.",
+    section_gallery:"Galleria",
+    section_about:"Descrizione",
+    desc_full:`Appartamento di 60mq a 30 metri dal lungomare, a 900mt dalla spiaggia di sabbia, a 10 minuti dal centro storico e dalla stazione ferroviaria.
+Al piano terra, nessuna scala, essenziale, con arredi tipici e ambiente ricostruito conservando le sue caratteristiche originali. Due ingressi indipendenti.
+
+La vista a prima mattina del mare blu a pochi metri è incantevole e renderà più piacevole la vostra visita a Bari.`,
+    section_services:"Servizi principali",
+    section_map:"Dove siamo",
+    map_text:"Lungomare, Bari — posizione approssimativa. Sostituisci con il tuo indirizzo o una mappa embedded.",
+    book_title:"Prenota / Richiedi info",
+    book_text:"Scrivici su WhatsApp o invia una mail. Oppure compila il form qui sotto.",
+    contact_form_title:"Contattaci",
+    choose:"Seleziona appartamento...",
+    send:"Invia richiesta",
+    distance_title:"Posizione:",
+    distance_text:"Lungomare, Bari — 10 min dal centro e dalla stazione"
+  },
+  en: {
+    title: "Apartments 30m from the seafront",
+    subtitle: "60 m² units, ground floor, typical furnishings, two independent entrances. Sea view a few meters away.",
+    contact: "Contact us",
+    section_apartments: "Our apartments",
+    intro_apartments: "We have multiple units — pick one for details or to send a request.",
+    apt1_title:"Whiteflower 1 — 60 m²",
+    apt1_desc:"Ground floor, 2 bedrooms, kitchen, bathroom. Ideal for families. Two independent entrances.",
+    apt2_title:"Whiteflower 2 — 55 m²",
+    apt2_desc:"Cozy, typical furnishings, good for couples & small groups.",
+    section_gallery:"Gallery",
+    section_about:"Description",
+    desc_full:`60sqm apartment 30 meters from the seafront, 900m from the sandy beach, 10 minutes from the historic center and the train station.
+Ground floor, no stairs, essential, with typical furnishings and interiors restored to keep original features. Two independent entrances.
+
+The morning view of the blue sea a few meters away is enchanting and will make your stay in Bari even nicer.`,
+    section_services:"Main amenities",
+    section_map:"Where we are",
+    map_text:"Seafront, Bari — approximate location. Replace with your address or an embedded map.",
+    book_title:"Book / Request info",
+    book_text:"Write to us on WhatsApp or send an email. Or fill the form below.",
+    contact_form_title:"Contact us",
+    choose:"Select apartment...",
+    send:"Send request",
+    distance_title:"Location:",
+    distance_text:"Seafront, Bari — 10 min to city center & station"
+  },
+  pl: {
+    title: "Apartamenty 30m od nabrzeża",
+    subtitle: "Jednostki 60 m², parter, typowe umeblowanie, dwa niezależne wejścia. Widok na morze kilka metrów dalej.",
+    contact: "Skontaktuj się",
+    section_apartments: "Nasze apartamenty",
+    intro_apartments: "Mamy kilka jednostek — wybierz jedną, aby zobaczyć szczegóły lub wysłać zapytanie.",
+    apt1_title:"Whiteflower 1 — 60 m²",
+    apt1_desc:"Parter, 2 sypialnie, kuchnia, łazienka. Idealne dla rodzin. Dwa niezależne wejścia.",
+    apt2_title:"Whiteflower 2 — 55 m²",
+    apt2_desc:"Przytulne, typowe wyposażenie, dobre dla par i małych grup.",
+    section_gallery:"Galeria",
+    section_about:"Opis",
+    desc_full:`Mieszkanie 60 m², 30 metrów od nabrzeża, 900 m od piaszczystej plaży, 10 minut od starego miasta i dworca kolejowego.
+Parter, bez schodów, proste, z typowym umeblowaniem i wnętrzami odrestaurowanymi z zachowaniem oryginalnych cech. Dwa niezależne wejścia.
+
+Poranny widok na niebieskie morze kilka metrów dalej jest zachwycający i uprzyjemni pobyt w Bari.`,
+    section_services:"Główne udogodnienia",
+    section_map:"Gdzie jesteśmy",
+    map_text:"Nabrzeże, Bari — przybliżona lokalizacja. Zastąp adresem lub osadzoną mapą.",
+    book_title:"Rezerwuj / Zapytaj",
+    book_text:"Napisz do nas na WhatsApp lub wyślij wiadomość e-mail. Lub wypełnij formularz poniżej.",
+    contact_form_title:"Skontaktuj się",
+    choose:"Wybierz apartament...",
+    send:"Wyślij zapytanie",
+    distance_title:"Lokalizacja:",
+    distance_text:"Nabrzeże, Bari — 10 min do centrum i stacji"
+  }
+};
+
+/* inizializza testi */
+function applyLang() {
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key = el.getAttribute('data-i18n');
+    if(I18N[LANG][key]) el.textContent = I18N[LANG][key];
+  });
+  // dettagli appartamenti nella lingua selezionata
+  document.querySelectorAll('.apt').forEach(node=>{
+    const id = node.getAttribute('data-apt-id');
+    if(APARTMENTS[id]) {
+      node.querySelector('h3').textContent = APARTMENTS[id].title[LANG];
+      node.querySelector('p').textContent = APARTMENTS[id].desc[LANG];
+    }
+  });
+  // select options remain in current language for simplicity
+}
+
+/* switch lingua */
+document.querySelectorAll('.lang-switch button').forEach(btn=>{
+  btn.addEventListener('click', e=>{
+    LANG = btn.dataset.lang;
+    applyLang();
+  });
+});
+
+/* dettaglio appartamento */
+function openDetail(id){
+  const data = APARTMENTS[id];
+  if(!data) return;
+  document.getElementById('detail').style.display='block';
+  document.getElementById('detail-img').src = data.img;
+  document.getElementById('detail-title').textContent = data.title[LANG];
+  document.getElementById('detail-desc').textContent = data.desc[LANG];
+  const ul = document.getElementById('detail-services');
+  ul.innerHTML = '';
+  data.services.forEach(s=>{
+    const li = document.createElement('li');
+    li.textContent = s;
+    ul.appendChild(li);
+  });
+  // aggiorna bottoni contatto nel dettaglio
+  document.getElementById('detail-wa').href = "https://wa.me/393401672538?text=Vorrei%20info%20su%20" + encodeURIComponent(data.title[LANG]);
+  document.getElementById('detail-mail').href = "mailto:biancofiore.nicola@gmail.com?subject=" + encodeURIComponent("Richiesta%20" + data.title[LANG]);
+}
+
+/* form: apri mail client con mailto (semplice, senza backend) */
+function sendEmail(e){
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const apt = document.getElementById('apt-select').value;
+  const msg = document.getElementById('message').value.trim();
+  const subject = encodeURIComponent("Richiesta " + apt + " - Whiteflower");
+  const body = encodeURIComponent("Nome: " + name + "\nEmail: " + email + "\nAppartamento: " + apt + "\n\nMessaggio:\n" + msg);
+  window.location.href = "mailto:biancofiore.nicola@gmail.com?subject="+subject+"&body="+body;
+}
+
+/* inizializzazione default */
+applyLang();
+
+/* istruzioni rapide:
+ - Se vuoi sostituire le immagini segnaposto: cambia gli URL delle immagini nel file HTML
+ - Per aggiungere appartamenti: duplica l'articolo <article class="apt"...> e aggiungi una voce in APARTMENTS
+ - Per la mappa: sostituisci il blocco "MAPPA (embed qui)" con un iframe Google Maps o OpenStreetMap
+*/
+</script>
+</body>
+</html>
